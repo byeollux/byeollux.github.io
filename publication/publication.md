@@ -13,6 +13,8 @@ Published under the name Byeol Kim (2021) and Byeol Kim Lux (2022-)
 <br><sup>*</sup> co-first author, <sup>✉</sup> corresponding author
 
 <h2><span style="font-size: 1.2rem !important; color: #e8c600;">In preparation</span></h2>
+<p id="2026_Lux">Witnessing others' suffering is associated with divergent mitochondrial transcriptonal programs in human monocytes<br><span style="font-size: 0.85rem !important; color: #555;">
+<b>Byeol Kim Lux</b>, Melanie C. Kos, Xin Li, Fred W. Kolling IV, Martin Picard, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/URL">bioRxiv</a>, <i>Submitted</i></span></p> 
 
 <p id="2026_Lux">Vicarious trauma primes innate immunity and reconfigures human brain networks
 <br><span style="font-size: 0.85rem !important; color: #555;">
@@ -22,12 +24,10 @@ Published under the name Byeol Kim (2021) and Byeol Kim Lux (2022-)
 <br><span style="font-size: 0.85rem !important; color: #555;">
 Hyemin Shin<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Hong Ji Kim, Choong-Wan Woo, <a href="https://www.biorxiv.org/content/10.1101/2023.07.06.547921v1">bioRxiv</a></span></p>
 
-<p id="2024_Han">Modeling spontaneous thought: A network-
-and language-based computational method
-<br><span style="font-size: 0.85rem !important; color: #555;">
-Jihoon Han<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Eunjin Lee, Yong-Seok Yoo, Choong-Wan Woo, <i>Under review</i></span></p>
-
 <h2><span style="font-size: 1.5rem !important; color: #548733;">2026</span></h2>
+
+<p id="2024_Han">Network and transformer-based affective dynamics modeling of spontaneous thought for negative affectivity prediction<br><span style="font-size: 0.85rem !important; color: #555;">
+Jihoon Han<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Eunjin Lee, Yong-Seok Yoo, Choong-Wan Woo, <i><a href="https://doi.ieeecomputersociety.org/10.1109/TAFFC.2026.3758359">IEEE Transactions on Affective Computing</a></i>2026<a href="/pdfs/2026_Han.pdf">PDF</a></span>
 
 <p id="2023_Lee">Spontaneous thought dynamics as a signature of positive and negative affectivity
 <br><span style="font-size: 0.85rem !important; color: #555;">
