@@ -27,7 +27,7 @@ Hyemin Shin<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Hong Ji Kim, Choong-W
 <h2><span style="font-size: 1.5rem !important; color: #548733;">2026</span></h2>
 
 <p id="2024_Han">Network and transformer-based affective dynamics modeling of spontaneous thought for negative affectivity prediction<br><span style="font-size: 0.85rem !important; color: #555;">
-Jihoon Han<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Eunjin Lee, Yong-Seok Yoo, Choong-Wan Woo, <i><a href="https://doi.ieeecomputersociety.org/10.1109/TAFFC.2026.3758359">IEEE Transactions on Affective Computing</a></i>2026<a href="/pdfs/2026_Han.pdf">PDF</a></span>
+Jihoon Han<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Eunjin Lee, Yong-Seok Yoo, Choong-Wan Woo, <i><a href="https://doi.ieeecomputersociety.org/10.1109/TAFFC.2026.3758359">IEEE Transactions on Affective Computing</a></i>, 2026 <a href="/pdfs/2026_Han.pdf">PDF</a></span>
 
 <p id="2023_Lee">Spontaneous thought dynamics as a signature of positive and negative affectivity
 <br><span style="font-size: 0.85rem !important; color: #555;">
