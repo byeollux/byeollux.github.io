@@ -14,7 +14,7 @@ Published under the name Byeol Kim (2021) and Byeol Kim Lux (2022-)
 
 <h2><span style="font-size: 1.2rem !important; color: #e8c600;">In preparation</span></h2>
 <p id="2026_Lux">Witnessing others' suffering is associated with divergent mitochondrial transcriptional programs in human monocytes<br><span style="font-size: 0.85rem !important; color: #555;">
-<b>Byeol Kim Lux</b>, Melanie C. Kos, Xin Li, Fred W. Kolling IV, Martin Picard, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.11.23.762555v1">bioRxiv</a>, <i>Submitted</i></span></p> 
+<b>Byeol Kim Lux</b>, Melanie C. Kos, Xin Li, Fred W. Kolling IV, Martin Picard, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.11.23.762555v2">bioRxiv</a>, <i>Submitted</i></span></p> 
 
 <p id="2026_Lux">Vicarious trauma primes innate immunity and reconfigures human brain networks
 <br><span style="font-size: 0.85rem !important; color: #555;">
