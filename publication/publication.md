@@ -14,15 +14,14 @@ Published under the name Byeol Kim (2021) and Byeol Kim Lux (2022-)
 
 <h2><span style="font-size: 1.2rem !important; color: #e8c600;">In preparation</span></h2>
 <p id="2026_Lux">Witnessing others' suffering is associated with divergent mitochondrial transcriptional programs in human monocytes<br><span style="font-size: 0.85rem !important; color: #555;">
-<b>Byeol Kim Lux</b>, Melanie C. Kos, Xin Li, Fred W. Kolling IV, Martin Picard, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.11.23.762555v2">bioRxiv</a>, <i>Submitted</i></span></p> 
+<b>Byeol Kim Lux</b>, Melanie C. Kos, Xin Li, Fred W. Kolling IV, Martin Picard, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.11.23.762555">bioRxiv</a>, <i>Submitted</i></span></p> 
 
-<p id="2026_Lux">Vicarious trauma primes innate immunity and reconfigures human brain networks
-<br><span style="font-size: 0.85rem !important; color: #555;">
-<b>Byeol Kim Lux</b>, Melanie C. Kos, David Ward, Fred W. Kolling IV, Xin Li, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.01.05.697785v1">bioRxiv</a>, <i>Under review</i></span></p> 
+<p id="2026_Lux">Witnessing trauma links brain network reconfiguration to monocyte transcriptional responses<br><span style="font-size: 0.85rem !important; color: #555;">
+<b>Byeol Kim Lux</b>, Melanie C. Kos, David Ward, Fred W. Kolling IV, Xin Li, Claudia V. Jakubzick, Tor D. Wager, <a href="https://www.biorxiv.org/content/10.64898/2026.01.05.697785">bioRxiv</a>, <i>Under review</i></span></p> 
 
 <p id="2023_Shin">Bodily maps of spontaneous thought
 <br><span style="font-size: 0.85rem !important; color: #555;">
-Hyemin Shin<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Hong Ji Kim, Choong-Wan Woo, <a href="https://www.biorxiv.org/content/10.1101/2023.07.06.547921v1">bioRxiv</a></span></p>
+Hyemin Shin<sup>*</sup>, <b>Byeol Kim Lux<sup>*</sup></b>, Hong Ji Kim, Choong-Wan Woo, <a href="https://www.biorxiv.org/content/10.1101/2023.07.06.547921">bioRxiv</a></span></p>
 
 <h2><span style="font-size: 1.5rem !important; color: #548733;">2026</span></h2>
 
